@@ -9,11 +9,11 @@ I’m a software engineer based in Colombia 🇨🇴 _(not Columbia)_. I help te
   
 I share my learning on my journey as a software engineer through [my blog](https://canro91.github.io/about/). I write about programming, learning, and life in general. In my free time, I like to read 📚 books _(on paper)_ and learn and teach 🗣️ foreign languages.
 
-- 🔭 I’m currently working as C# backend engineer and technical writer
+- 🔭 I’m currently working as C# backend engineer and digital writer
 - 🌱 I’m currently learning ~~JavaScript/React and~~ 🇧🇷 Brazilian Portuguese
 - 👯 I’m looking to collaborate on C#, Python or Go open source projects
 - 💬 Ask me about C#, language learning, or anything else. I don't have all answers, tho
-- ⚡ Fun facts: ~~cat owner,~~ [vim user](https://canro91.github.io/2020/09/14/LearnVimForFunAndProfit/), [plain-text lover](https://canro91.github.io/2020/08/29/HowITakeNotes/) and [Zettelkasten practitioner](https://canro91.github.io/2020/11/18/HowToTakeSmartNotes/)
+- ⚡ Fun facts: ~~cat owner,~~ vim user, plain-text lover, and Zettelkasten practitioner
 
 <h2>Start here</h2>
 
@@ -25,4 +25,4 @@ If you don’t know where to start reading my blog, head to any of these posts:
 - [Three Tips to Read Code More Effectively](https://canro91.github.io/2025/03/26/ReadCode/)
 - [10 Ways to Stand Out at Work—Other than Work Hard](https://canro91.github.io/2025/02/26/StandOutAtWork/)
 
-_Starting out or already on the software engineering journey? <a href="https://imcsarag.gumroad.com/l/careerlessonsfromthetrenches" target="_blank">Join my free 7-day email course</a> where I distill 10+ years of career lessons into 7 short emails—so you can skip years of trial and error and move your career forward. Email #1 could save your next software projects from failure._
+_Starting out or already on the software engineering journey? To help you build future-proof skills, check out <a href="https://imcsarag.gumroad.com/l/streetsmartcoding/?utm_source=github&utm_medium=readme&utm_campaign=canro91-readme" target="_blank">Street-Smart Coding</a>. The roadmap I wish I had on my journey from junior/mid-level to senior._
