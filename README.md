@@ -25,4 +25,4 @@ If you don’t know where to start reading my blog, head to any of these posts:
 - [Three Tips to Read Code More Effectively](https://canro91.github.io/2025/03/26/ReadCode/)
 - [10 Ways to Stand Out at Work—Other than Work Hard](https://canro91.github.io/2025/02/26/StandOutAtWork/)
 
-_Starting out or already on the software engineering journey? To help you build future-proof skills, check out <a href="https://imcsarag.gumroad.com/l/streetsmartcoding/?utm_source=github&utm_medium=readme&utm_campaign=canro91-readme" target="_blank">Street-Smart Coding</a>. The roadmap I wish I had on my journey from junior/mid-level to senior._
+_Starting out or already on the software engineering journey? To help you build real-world coding skills, check out <a href="https://imcsarag.gumroad.com/l/streetsmartcoding/?utm_source=github&utm_medium=readme&utm_campaign=canro91-readme" target="_blank">Street-Smart Coding</a>. The roadmap I wish I had on my journey from junior/mid-level to senior._
